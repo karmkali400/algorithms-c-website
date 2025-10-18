@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorithms and C Language - University Project</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f8f9fa; }
+        .hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 50px 0; text-align: center; }
+        .section { padding: 40px 0; }
+        code { background-color: #f4f4f4; padding: 10px; border-radius: 5px; display: block; }
+        footer { background-color: #343a40; color: white; text-align: center; padding: 20px; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Algo & C Project</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#intro">Introduction</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#algorithms">Algorithms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#c-lang">C Language</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#examples">Examples</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#references">References</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Exploring Algorithms and C Language</h1>
+            <p>A University Project by [Your Name] - [Course/Year]</p>
+        </div>
+    </section>
+
+    <section id="intro" class="section">
+        <div class="container">
+            <h2>Introduction</h2>
+            <p>This website serves as a comprehensive guide to algorithms and the C programming language, developed as part of a university computer science project. Algorithms are step-by-step procedures for solving problems, and C is a powerful low-level language ideal for implementing them efficiently.</p>
+            <p>Key objectives: Educate on fundamental concepts, provide code examples, and demonstrate real-world applications.</p>
+        </div>
+    </section>
+
+    <section id="algorithms" class="section bg-light">
+        <div class="container">
+            <h2>Key Algorithms</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <h4>Sorting Algorithms</h4>
+                    <p>Examples include Bubble Sort, Quick Sort, and Merge Sort. These organize data efficiently.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>Searching Algorithms</h4>
+                    <p>Binary Search and Linear Search help find elements in datasets.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>Graph Algorithms</h4>
+                    <p>Dijkstra's and BFS for pathfinding and network analysis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="c-lang" class="section">
+        <div class="container">
+            <h2>C Language Basics</h2>
+            <p>C is a procedural language developed by Dennis Ritchie in 1972. It's used for system programming, embedded systems, and performance-critical applications.</p>
+            <ul>
+                <li><strong>Syntax:</strong> Variables, loops (for, while), conditionals (if-else).</li>
+                <li><strong>Pointers:</strong> Direct memory manipulation.</li>
+                <li><strong>Libraries:</strong> Standard I/O with <code>&lt;stdio.h&gt;</code>, math with <code>&lt;math.h&gt;</code>.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="examples" class="section bg-light">
+        <div class="container">
+            <h2>Code Examples</h2>
+            <h4>Bubble Sort in C</h4>
+            <code>
+#include &lt;stdio.h&gt;<br>
+void bubbleSort(int arr[], int n) {<br>
+    for (int i = 0; i &lt; n-1; i++) {<br>
+        for (int j = 0; j &lt; n-i-1; j++) {<br>
+            if (arr[j] > arr[j+1]) {<br>
+                int temp = arr[j];<br>
+                arr[j] = arr[j+1];<br>
+                arr[j+1] = temp;<br>
+            }<br>
+        }<br>
+    }<br>
+}<br>
+int main() {<br>
+    int arr[] = {64, 34, 25, 12, 22};<br>
+    bubbleSort(arr, 5);<br>
+    printf("Sorted array: ");<br>
+    for (int i = 0; i &lt; 5; i++) printf("%d ", arr[i]);<br>
+    return 0;<br>
+}
+            </code>
+            <p>This sorts an array in O(n²) time complexity.</p>
+        </div>
+    </section>
+
+    <section id="references" class="section">
+        <div class="container">
+            <h2>References</h2>
+            <ul>
+                <li>"Introduction to Algorithms" by Cormen et al.</li>
+                <li>"The C Programming Language" by Kernighan and Ritchie.</li>
+                <li>Online resources: GeeksforGeeks, W3Schools.</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 University Project. Built with HTML, CSS, and Bootstrap. [Your Name] - Contact: [your.email@example.com]</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
